@@ -1,26 +1,30 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Fix Tailwind CSS v4 global `img { max-width: 100%; height: auto; }` reset
+   that breaks Leaflet raster map tile sizing and positioning */
+.leaflet-container img,
+.leaflet-container img.leaflet-tile,
+.leaflet-container img.leaflet-marker-icon,
+.leaflet-container img.leaflet-marker-shadow {
+  max-width: none !important;
+  max-height: none !important;
+  width: auto;
+  height: auto;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.leaflet-tile-container img {
+  width: 256px !important;
+  height: 256px !important;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.leaflet-container {
+  font-family: inherit;
+  background-color: #f1f5f9;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.rileslive-station-marker,
+.rileslive-train-marker,
+.rileslive-last-seen-marker {
+  background: transparent !important;
+  border: none !important;
 }
