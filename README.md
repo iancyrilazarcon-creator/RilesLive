@@ -1,7 +1,6 @@
 # RilesLive
 
-Real-time train tracking for Metro Manila's LRT-2 (Recto to Antipolo), powered by commuters. Built for the Teens in AI Global Challenge 2027.
-
+Real-time train tracking for Metro Manila's LRT-2 (Recto to Antipolo), powered by commuters.
 ## Why I Built This
 Over 100,000 students and workers ride LRT-2 every day, yet there are no public arrival boards or live train trackers. Commuters standing outside a station have no way to tell if a train is 2 minutes away or delayed by 25 minutes, making it hard to decide whether to line up for the train or take a jeepney or UV Express along Aurora Boulevard and Marcos Highway.
 
